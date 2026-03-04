@@ -50,3 +50,17 @@ const highest = students.reduce((max, student) => {
 // Total Marks: 320
 // Average: 64
 // Highest: Nadia
+
+
+// const numbers = [5, 8, 12, 7, 3, 10];
+// শুধু even numbers বের করো।
+// তাদের যোগফল বের করো।
+
+
+const numbers = [5, 8, 12, 7, 3, 10];
+
+const sumEven = numbers
+  .filter(num => num % 2 === 0)
+  .reduce((sum, num) => sum + num, 0);
+
+console.log(sumEven); // 30
