@@ -63,4 +63,16 @@ const sumEven = numbers
   .filter(num => num % 2 === 0)
   .reduce((sum, num) => sum + num, 0);
 
-console.log(sumEven); // 30
+console.log(sumEven); 
+
+
+
+// শুধু ODD numbers বের করো।
+// তাদের যোগফল বের করো।
+const numbers2 = [5, 8, 12, 7, 3, 10];
+
+const sumOdd = numbers2
+  .filter(num => num % 2 === 1)
+  .reduce((sum, num) => sum + num, 0);
+
+console.log(sumOdd); 
